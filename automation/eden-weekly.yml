@@ -1,0 +1,50 @@
+name: EDEN weekly evidence audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: eden-public-pages
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify integrity and audit rules
+        run: python3 -m unittest discover -s integrity -p 'test_*.py'
+      - name: Check public sources
+        run: python3 integrity/audit_public.py --online
+      - name: Keep report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: eden-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: docs/audit/latest.json
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Prepare website
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: docs
+  deploy:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish audited site
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

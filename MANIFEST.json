@@ -1,0 +1,20 @@
+{
+  "automation/eden-weekly.yml": "ad27d65f5234842b06fc908ea935e06f4f41fc061c7575943996e13dd5aa4c6e",
+  "docs/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "docs/app.js": "90899d96d6020a9ba92c22d6f89be16421625600d8260d83e55cd41ff69b4dc3",
+  "docs/index.html": "f5cb49023392e84ec2619b05c8ffab8aa1e5c9aa1f884b3597c1a1eeb645b3c1",
+  "docs/lang/en.js": "3578dc012789c4443751c26c2ab165613d11c75e0788c940d3794b4aae9508a0",
+  "docs/lang/es.js": "491601fca9631b278536c0b3943a04eaeb1c67c5ce9297f0d8abec90570313ea",
+  "docs/lang/fr.js": "da19788d39e6cf3fa6da7d885b72ec4006afb9c55c8f1fe7ee37c9bb182bee93",
+  "docs/lang/it.js": "7278d4081687aaf43dad005cb649b1305698fde94aa3267211f0de3eab5a0b7d",
+  "docs/original/index.html": "ac2028b9e2636cb302f6ad7d07360de22068ce81c7869f9c48019360723843b0",
+  "docs/original/preview_mobile.png": "f92ab8827574b41fe5a44e548649ce1705284062a894ded4b9bc8d6bfb0f2aeb",
+  "docs/original/README.md": "1a326f90f30e401a83d8a136cee264d041c39371ae63a20677977fcbce1a2c04",
+  "docs/original/registro_fonti.json": "b4f59b23964eaf83308d260a11c1ad5cd36d112462ce0b75c338a7a5bfe64f4c",
+  "docs/original/Scacchiera_Quantica_Umanita_Indipendente_v0.2.html": "ebbc46e69da984e21c09550f35ca861077b9c96ca90bdac74d85fefebc9d5962",
+  "GOVERNANCE.md": "8bb4813c868a14097c5d5aa79e8310c3082eeaabc2108745585cb3a49db5af41",
+  "integrity/audit_public.py": "34a349b7f4addf753356b2d1fd5dc939375ff7678051dba2241eeaa634a892f6",
+  "integrity/browser_check.py": "83e1c823e5867b892f3197f79c6947fd31a4265dc91d06cb61210b082bc79e80",
+  "integrity/test_audit_public.py": "8dacb54baff59fc262be926096e4406a5676ff1e540807bd3d1006efdc94a4eb",
+  "README.md": "139e0e9f0fa0de43d282cc2d2e375b56706bc9f6041aabc5aae5c5a10fab6697"
+}
